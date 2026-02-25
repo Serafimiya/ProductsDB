@@ -1,0 +1,52 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="icon.ico" />
+    <None Remove="img\D036H2.jpg" />
+    <None Remove="img\D548T5.jpg" />
+    <None Remove="img\D644G3.jpg" />
+    <None Remove="img\F735F5.jpg" />
+    <None Remove="img\F835F5.jpg" />
+    <None Remove="img\F836E5.jpg" />
+    <None Remove="img\H482Y6.jpg" />
+    <None Remove="img\N835D4.jpg" />
+    <None Remove="img\N835F5.jpg" />
+    <None Remove="img\picture.png" />
+    <None Remove="img\А112Т4.jpg" />
+    <None Remove="logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.23" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.23" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.23">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="icon.ico" />
+    <Resource Include="img\D036H2.jpg" />
+    <Resource Include="img\D548T5.jpg" />
+    <Resource Include="img\D644G3.jpg" />
+    <Resource Include="img\F735F5.jpg" />
+    <Resource Include="img\F835F5.jpg" />
+    <Resource Include="img\F836E5.jpg" />
+    <Resource Include="img\H482Y6.jpg" />
+    <Resource Include="img\N835D4.jpg" />
+    <Resource Include="img\N835F5.jpg" />
+    <Resource Include="img\picture.png" />
+    <Resource Include="img\А112Т4.jpg" />
+    <Resource Include="logo.png" />
+  </ItemGroup>
+
+</Project>
